@@ -1,4 +1,4 @@
-# Hi, I'm Fahimuz Zaman 👋
+# Hi, I'm Fahimuzzaman Fahim 👋
 
 **Cybersecurity & Data Analytics** | B.S. Computer and Information Technology, Minnesota State University, Mankato | Based in Mankato, MN
 
@@ -7,6 +7,8 @@ I build security and data projects, from ML-based intrusion detection research t
 ## 🔍 What I work on
 - **Cybersecurity:** intrusion detection, adversarial machine learning, network security
 - **Data analytics:** Python, SQL, dashboards, data visualization
+- **Cloud:** AWS, Microsoft Azure
+- **AI:** LLMs, RAG, ChatGPT, Claude
 - **IT and networking:** Cisco Packet Tracer, VLANs, EIGRP, ACLs, DHCP
 
 ## 🚀 Featured projects
@@ -18,7 +20,7 @@ I build security and data projects, from ML-based intrusion detection research t
 | [sales-analytics-dashboard](https://github.com/Fahimuz/sales-analytics-dashboard) | Sales analytics with Python and SQL |
 
 ## 🛠️ Tools and skills
-Python · SQL · Jupyter · Machine Learning · LLMs / RAG · Cisco Packet Tracer · Networking · Git
+Python · SQL · Jupyter · Machine Learning · Cloud (AWS, Azure) · AI tools (ChatGPT, Claude) · LLMs / RAG · Cisco Packet Tracer · Networking · Git
 
 ## 🎓 Education and certifications
 - B.S. Computer and Information Technology (Minor: Technical Communication), Minnesota State University, Mankato. GPA 3.58, Dean's List every semester
